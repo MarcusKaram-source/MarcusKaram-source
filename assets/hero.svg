@@ -36,10 +36,10 @@
   
     <rect x="586" y="60" width="126" height="44" rx="2" fill="#0B1118" stroke="#121A26" stroke-width="1" />
     <text x="598" y="76" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9" letter-spacing="1.1" fill="#64748B">CONTRIBUTIONS (1Y)</text>
-    <text x="598" y="96" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#F8FAFC">56</text>
+    <text x="598" y="96" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#F8FAFC">57</text>
     <rect x="722" y="60" width="126" height="44" rx="2" fill="#0B1118" stroke="#121A26" stroke-width="1" />
     <text x="734" y="76" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9" letter-spacing="1.1" fill="#64748B">COMMITS (1Y)</text>
-    <text x="734" y="96" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#F8FAFC">44</text>
+    <text x="734" y="96" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#F8FAFC">45</text>
     <rect x="586" y="112" width="126" height="44" rx="2" fill="#0B1118" stroke="#121A26" stroke-width="1" />
     <text x="598" y="128" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9" letter-spacing="1.1" fill="#64748B">ACTIVE STREAK</text>
     <text x="598" y="148" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#00FFB2">3d</text>
@@ -63,7 +63,7 @@
     <rect x="666.8" y="223" width="6" height="3" rx="1" fill="#141E2B" />
     <rect x="676.9" y="223" width="6" height="3" rx="1" fill="#141E2B" />
     <rect x="687.0" y="223" width="6" height="3" rx="1" fill="#141E2B" />
-    <rect x="697.1" y="219" width="6" height="7" rx="1" fill="#00D4FF" />
+    <rect x="697.1" y="220" width="6" height="6" rx="1" fill="#00D4FF" />
     <rect x="707.2" y="223" width="6" height="3" rx="1" fill="#141E2B" />
     <rect x="717.3" y="223" width="6" height="3" rx="1" fill="#141E2B" />
     <rect x="727.4" y="223" width="6" height="3" rx="1" fill="#141E2B" />
@@ -72,10 +72,10 @@
     <rect x="757.7" y="223" width="6" height="3" rx="1" fill="#141E2B" />
     <rect x="767.8" y="223" width="6" height="3" rx="1" fill="#141E2B" />
     <rect x="777.9" y="223" width="6" height="3" rx="1" fill="#141E2B" />
-    <rect x="788.0" y="212" width="6" height="14" rx="1" fill="#00D4FF" />
+    <rect x="788.0" y="214" width="6" height="12" rx="1" fill="#00D4FF" />
     <rect x="798.1" y="223" width="6" height="3" rx="1" fill="#141E2B" />
     <rect x="808.2" y="223" width="6" height="3" rx="1" fill="#141E2B" />
-    <rect x="818.3" y="219" width="6" height="7" rx="1" fill="#00D4FF" />
+    <rect x="818.3" y="220" width="6" height="6" rx="1" fill="#00D4FF" />
     <rect x="828.4" y="223" width="6" height="3" rx="1" fill="#141E2B" />
     <rect x="838.5" y="192" width="6" height="34" rx="1" fill="#00D4FF" />
   </g>
