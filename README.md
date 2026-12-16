@@ -1,29 +1,34 @@
+<div align="center">
+
+<a href="https://marcus-karam.vercel.app">
+  <img src="./assets/header.svg" width="100%" alt="Marcus Karam - Forward Deployed Engineer" />
+</a>
+
 <p>
   <a href="https://marcus-karam.vercel.app">
-    <img src="./assets/hero.svg" width="100%" alt="Marcus Karam - Software Engineer and Forward Deployed Engineer" />
+    <img src="./assets/architecture.svg" width="49.2%" alt="Core Architecture: B2B CRM & ERP, AI Agent Automation, Red Teaming" />
   </a>
-</p>
-
-<p>
-  <a href="https://github.com/MarcusKaram-source/cairo-bistro-pos-erp">
-    <img src="./assets/flagship.svg" width="100%" alt="Flagship System: cairo-bistro-pos-erp" />
-  </a>
-</p>
-
-| Domain | System | Architecture &amp; Invariants |
-| :--- | :--- | :--- |
-| `crm_ai` | [realestate-ai-concierge-showcase](https://github.com/MarcusKaram-source/realestate-ai-concierge-showcase) | Multi-tenant Meta webhook concierge with 3s Redis debounce, BullMQ queues, and tenant-scoped PostgreSQL |
-| `swarm` | [agentic-swarm-opencode-demo](https://github.com/MarcusKaram-source/agentic-swarm-opencode-demo) | Verifiable build/test/audit swarm enforcing Ed25519 CI attestations, SHA-256 tree binding, and CAS merge gates |
-| `offsec` | [opencode-red-team-swarm](https://github.com/MarcusKaram-source/opencode-red-team-swarm) | 17-agent red team assessment framework aligned with NIST SP 800-115 and MITRE ATT&amp;CK for authorized testing |
-
-<p>
-  <img src="./assets/stack.svg" width="100%" alt="Core Stack: TypeScript, Next.js, Node.js, Fastify, Python, FastAPI, PostgreSQL, Redis, Docker" />
-</p>
-
-<p>
   <a href="https://github.com/MarcusKaram-source">
-    <img src="./assets/telemetry.svg" width="100%" alt="GitHub 53-Week Contribution Telemetry" />
+    <img src="./assets/telemetry.svg" width="49.2%" alt="GitHub Telemetry and Activity Pipeline" />
   </a>
 </p>
 
-`portfolio` [marcus-karam.vercel.app](https://marcus-karam.vercel.app) · `github` [MarcusKaram-source](https://github.com/MarcusKaram-source)
+<h4 align="left">DEPLOYED SYSTEMS</h4>
+
+<p>
+  <a href="https://github.com/MarcusKaram-source/opencode-red-team-swarm">
+    <img src="./assets/sys-opencode.svg" width="32.4%" alt="opencode-red-team-swarm" />
+  </a>
+  <a href="https://github.com/MarcusKaram-source/hermes-ai-video-editor-showcase">
+    <img src="./assets/sys-hermes.svg" width="32.4%" alt="hermes-ai-video-editor" />
+  </a>
+  <a href="https://github.com/MarcusKaram-source/realestate-ai-concierge-showcase">
+    <img src="./assets/sys-whatsapp.svg" width="32.4%" alt="whatsapp-ai-concierge" />
+  </a>
+</p>
+
+<a href="https://marcus-karam.vercel.app">
+  <img src="./assets/stack.svg" width="100%" alt="Tech Stack: TypeScript, Next.js, Fastify, Python, FastAPI, PostgreSQL, Redis, Docker, Linux" />
+</a>
+
+</div>

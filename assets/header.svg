@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="216" viewBox="0 0 880 216" role="img" aria-label="Marcus Karam - Forward Deployed Engineer">
+  <defs>
+    <pattern id="hdr-grid" width="22" height="22" patternUnits="userSpaceOnUse">
+      <path d="M 22 0 L 0 0 0 22" fill="none" stroke="#12171F" stroke-width="0.7" />
+    </pattern>
+    <style>
+      .mono { font-family: 'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
+    </style>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="879" height="215" fill="#090B0E" />
+  <rect x="1" y="1" width="878" height="214" fill="url(#hdr-grid)" />
+  <rect x="0.5" y="0.5" width="879" height="215" fill="none" stroke="#21262D" stroke-width="1" />
+
+  <!-- Corner Brackets -->
+  <g stroke="#8B949E" stroke-width="1.5" fill="none">
+    <path d="M1 14 V1 H14" />
+    <path d="M866 1 H879 V14" />
+    <path d="M1 202 V215 H14" />
+    <path d="M866 215 H879 V202" />
+  </g>
+
+  <!-- Left Identity Block -->
+  <text x="34" y="64" class="mono" font-size="34" font-weight="700" letter-spacing="1.8" fill="#F0F6FC">MARCUS KARAM</text>
+  <text x="34" y="94" class="mono" font-size="13" letter-spacing="0.8" fill="#C9D1D9">FORWARD DEPLOYED ENGINEER // B2B SYSTEMS &amp; OFFENSIVE SECURITY</text>
+  <text x="34" y="120" class="mono" font-size="12" letter-spacing="0.4" fill="#6E7681">@MarcusKaram-source  //  marcus-karam.vercel.app</text>
+
+  <line x1="34" y1="142" x2="606" y2="142" stroke="#21262D" stroke-width="1" />
+
+  <!-- Status Strip -->
+  <rect x="34" y="159" width="256" height="28" fill="#0D1117" stroke="#21262D" stroke-width="1" />
+  <rect x="34" y="159" width="256" height="28" fill="none" stroke="#00E676" stroke-opacity="0.45" stroke-width="1" />
+  <text x="162" y="177" text-anchor="middle" class="mono" font-size="11" letter-spacing="0.7" fill="#E6EDF3">[ STATUS: <tspan fill="#00E676" font-weight="700">ACTIVE // DEPLOYED</tspan> ]</text>
+  <text x="306" y="177" class="mono" font-size="10.5" letter-spacing="0.6" fill="#6E7681">SYS_REF: MK-0X7F // INFRA_STABLE</text>
+
+  <!-- Vertical Split -->
+  <line x1="632" y1="10" x2="632" y2="206" stroke="#21262D" stroke-width="1" />
+
+  <!-- Right Technical Wireframe Cube Schematic -->
+  <rect x="646" y="14" width="220" height="188" fill="#090B0E" fill-opacity="0.55" stroke="#1B2129" stroke-width="1" />
+  <g stroke="#6E7681" stroke-width="1" fill="none">
+    <!-- Registration crosshairs -->
+    <path d="M658 26 H670 M664 20 V32" />
+    <path d="M842 26 H854 M848 20 V32" />
+    <path d="M658 176 H670 M664 170 V182" />
+    <path d="M842 176 H854 M848 170 V182" />
+    <!-- Dimension caliper ticks -->
+    <path d="M756 20 V34 M751 20 H761 M751 34 H761" stroke="#484F58" />
+    <path d="M756 170 V184 M751 170 H761 M751 184 H761" stroke="#484F58" />
+    <path d="M656 106 H672 M656 101 V111 M672 101 V111" stroke="#484F58" />
+    <path d="M840 106 H856 M840 101 V111 M856 101 V111" stroke="#484F58" />
+  </g>
+
+  <!-- Wireframe Cube Centered at (756, 106) -->
+  <!-- Outer cube: front [706,74 -> 778,146], back [734,54 -> 806,126] -->
+  <g stroke="#8B949E" stroke-width="1.2" fill="none">
+    <rect x="706" y="74" width="72" height="72" />
+    <rect x="734" y="54" width="72" height="72" />
+    <line x1="706" y1="74" x2="734" y2="54" />
+    <line x1="778" y1="74" x2="806" y2="54" />
+    <line x1="706" y1="146" x2="734" y2="126" />
+    <line x1="778" y1="146" x2="806" y2="126" />
+  </g>
+  <!-- Inner core cube + diagonals -->
+  <g stroke="#484F58" stroke-width="0.9" fill="none">
+    <rect x="726" y="90" width="38" height="38" />
+    <rect x="742" y="78" width="38" height="38" />
+    <line x1="726" y1="90" x2="742" y2="78" />
+    <line x1="764" y1="90" x2="780" y2="78" />
+    <line x1="726" y1="128" x2="742" y2="116" />
+    <line x1="764" y1="128" x2="780" y2="116" />
+    <line x1="706" y1="110" x2="806" y2="110" stroke-dasharray="2,3" />
+    <line x1="756" y1="54" x2="756" y2="146" stroke-dasharray="2,3" />
+  </g>
+  <circle cx="756" cy="106" r="2.2" fill="#00E676" />
+
+  <text x="656" y="196" class="mono" font-size="8.5" fill="#484F58">X: 42.1 // Y: 98.7</text>
+  <text x="856" y="196" text-anchor="end" class="mono" font-size="8.5" fill="#484F58">MK // SOURCE</text>
+</svg>
