@@ -103,14 +103,17 @@ def compute_streak(days: list[dict]) -> int:
     return streak
 
 
-def bucket_calendar(weeks: list[dict], target_cols: int = 24) -> tuple[list[list[int]], list[tuple[int, str]]]:
-    """Fold 52-53 weekly columns into 24 visual columns while preserving all weekday counts."""
+def bucket_recent_calendar(
+    weeks: list[dict], source_weeks: int = 32, target_cols: int = 16
+) -> tuple[list[list[int]], list[tuple[int, str]]]:
+    """Fold the most recent ~7.5 months (32 weeks) into 16 bold bi-weekly columns."""
+    recent_weeks = weeks[-source_weeks:] if len(weeks) >= source_weeks else weeks
     buckets: list[list[int]] = [[0] * 7 for _ in range(target_cols)]
     month_anchors: list[tuple[int, str]] = []
     seen_months: set[str] = set()
-    total_weeks = max(len(weeks), 1)
+    total_weeks = max(len(recent_weeks), 1)
 
-    for w_idx, week in enumerate(weeks):
+    for w_idx, week in enumerate(recent_weeks):
         col = min(target_cols - 1, (w_idx * target_cols) // total_weeks)
         days = week.get("contributionDays", [])
         if days:
@@ -118,14 +121,12 @@ def bucket_calendar(weeks: list[dict], target_cols: int = 24) -> tuple[list[list
             month_key = days[0]["date"][:7]
             if month_key not in seen_months:
                 seen_months.add(month_key)
-                if not month_anchors or (col - month_anchors[-1][0]) >= 2 or (len(month_anchors) == 0):
-                    month_anchors.append((col, month_abbr))
-                elif (col * 16 - month_anchors[-1][0] * 16) >= 24:
+                if not month_anchors or (col - month_anchors[-1][0]) >= 2:
                     month_anchors.append((col, month_abbr))
         for d_idx, day in enumerate(days[:7]):
             buckets[col][d_idx] += int(day["contributionCount"])
 
-    return buckets, month_anchors[:12]
+    return buckets, month_anchors
 
 
 def level_color(count: int, max_cell: int) -> str:
@@ -159,56 +160,59 @@ def render_telemetry_svg(user: dict) -> str:
     repos = int(user["repositories"]["totalCount"])
     stars = sum(int(n["stargazerCount"]) for n in user["repositories"]["nodes"])
 
-    buckets, month_anchors = bucket_calendar(weeks, target_cols=24)
+    buckets, month_anchors = bucket_recent_calendar(weeks, source_weeks=32, target_cols=16)
     max_cell = max((val for col in buckets for val in col), default=1)
 
     activity_level = "OPTIMAL" if streak >= 3 or contributions >= 50 else "ACTIVE" if contributions > 0 else "IDLE"
 
     # Metrics strip: 5 columns across x=20..414 (width 394)
     metrics = [
-        ("COMMITS:", format_num(commits), 84),
-        ("CONTRIBUTIONS:", format_num(contributions), 104),
-        ("STREAK:", f"{streak} DAYS", 80),
+        ("CONTRIBUTIONS:", format_num(contributions), 102),
+        ("COMMITS:", format_num(commits), 80),
+        ("STREAK:", f"{streak} DAYS", 84),
         ("REPOS:", format_num(repos), 64),
-        ("STARS:", format_num(stars), 62),
+        ("STARS:", format_num(stars), 64),
     ]
     metric_svg: list[str] = []
     cur_x = 20
     for idx, (label, val, col_w) in enumerate(metrics):
         if idx > 0:
             metric_svg.append(
-                f'  <line x1="{cur_x}" y1="78" x2="{cur_x}" y2="124" stroke="#21262D" stroke-width="1" />'
+                f'  <line x1="{cur_x}" y1="78" x2="{cur_x}" y2="122" stroke="#21262D" stroke-width="1" />'
             )
         metric_svg.append(
-            f'  <text x="{cur_x + 10}" y="94" class="mono" font-size="8.5" fill="#6E7681">{html.escape(label)}</text>'
+            f'  <text x="{cur_x + 10}" y="93" class="mono" font-size="8.5" fill="#6E7681">{html.escape(label)}</text>'
         )
         val_color = "#00E676" if label == "STREAK:" and streak > 0 else "#F0F6FC"
         metric_svg.append(
-            f'  <text x="{cur_x + 10}" y="114" class="mono" font-size="13" font-weight="700" fill="{val_color}">{html.escape(val)}</text>'
+            f'  <text x="{cur_x + 10}" y="114" class="mono" font-size="14" font-weight="700" fill="{val_color}">{html.escape(val)}</text>'
         )
         cur_x += col_w
 
-    # 24x7 emerald activity matrix centered inside x=22..412
-    start_x = 25
-    start_y = 152
-    cell = 12
-    step = 16  # 24*16 - 4 = 380 -> ends at x=405
+    # 16x7 bold emerald activity matrix filling x=28..406 and y=142..285
+    start_x = 28
+    start_y = 142
+    cell = 17
+    step_x = 24  # 16*24 - 7 = 377 -> ends at x=405
+    step_y = 21  # 7*21 - 4 = 143 -> ends at y=285
     grid_rects: list[str] = []
     for c_idx, col_vals in enumerate(buckets):
-        cx = start_x + c_idx * step
+        cx = start_x + c_idx * step_x
         for r_idx, count in enumerate(col_vals):
-            cy = start_y + r_idx * step
+            cy = start_y + r_idx * step_y
             fill = level_color(count, max_cell)
-            stroke = ' stroke="#1C222B" stroke-width="0.6"' if count == 0 else ""
-            grid_rects.append(f'  <rect x="{cx}" y="{cy}" width="{cell}" height="{cell}" rx="2" fill="{fill}"{stroke} />')
+            stroke = ' stroke="#1C222B" stroke-width="0.7"' if count == 0 else ""
+            grid_rects.append(
+                f'  <rect x="{cx}" y="{cy}" width="{cell}" height="{cell}" rx="2.5" fill="{fill}"{stroke} />'
+            )
 
     month_svg = [
-        f'  <text x="{start_x + col * step}" y="284" class="mono" font-size="8.5" fill="#6E7681">{html.escape(abbr)}</text>'
+        f'  <text x="{start_x + col * step_x}" y="302" class="mono" font-size="9" letter-spacing="0.6" fill="#6E7681">{html.escape(abbr)}</text>'
         for col, abbr in month_anchors
     ]
 
     legend_swatches = "".join(
-        f'<rect x="{96 + i * 14}" y="324" width="10" height="10" rx="2" fill="{c}" />'
+        f'<rect x="{99 + i * 14}" y="328" width="10" height="10" rx="2" fill="{c}" />'
         for i, c in enumerate(INTENSITY_COLORS)
     )
 
@@ -239,7 +243,7 @@ def render_telemetry_svg(user: dict) -> str:
   <line x1="20" y1="60" x2="414" y2="60" stroke="#21262D" stroke-width="1" />
 
   <!-- Metrics Strip -->
-  <rect x="20" y="72" width="394" height="58" fill="#0D1117" stroke="#21262D" stroke-width="1" />
+  <rect x="20" y="72" width="394" height="56" fill="#0D1117" stroke="#21262D" stroke-width="1" />
 {chr(10).join(metric_svg)}
 
   <!-- Contribution Matrix -->
@@ -249,10 +253,10 @@ def render_telemetry_svg(user: dict) -> str:
 {chr(10).join(month_svg)}
 
   <!-- Key & Status Footer -->
-  <rect x="20" y="312" width="394" height="34" fill="#0D1117" stroke="#21262D" stroke-width="1" />
-  <text x="32" y="333" class="mono" font-size="9" fill="#6E7681">KEY: LESS [</text>
+  <rect x="20" y="316" width="394" height="34" fill="#0D1117" stroke="#21262D" stroke-width="1" />
+  <text x="32" y="337" class="mono" font-size="9" fill="#6E7681">KEY: LESS [</text>
   {legend_swatches}
-  <text x="172" y="333" class="mono" font-size="9" fill="#6E7681">] MORE  //  ACTIVITY: <tspan fill="#00E676" font-weight="700">{html.escape(activity_level)}</tspan></text>
+  <text x="174" y="337" class="mono" font-size="9" fill="#6E7681">] MORE  //  ACTIVITY: <tspan fill="#00E676" font-weight="700">{html.escape(activity_level)}</tspan></text>
 </svg>
 """
 
