@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="256" viewBox="0 0 880 256" role="img" aria-label="Marcus Karam - Software Engineer and Forward Deployed Engineer">
+  <rect x="0.5" y="0.5" width="879" height="255" rx="3" fill="#060A0F" stroke="#1A2332" />
+  
+  <g stroke="#00D4FF" stroke-width="1.5" fill="none">
+    <path d="M1 14 V1 H14" />
+    <path d="M866 1 H879 V14" />
+    <path d="M1 242 V255 H14" />
+    <path d="M866 255 H879 V242" />
+  </g>
+
+  <!-- Identity Monogram + Role -->
+  <rect x="36" y="28" width="30" height="30" rx="2" fill="#0B1118" stroke="#00D4FF" stroke-width="1.2" />
+  <text x="51" y="47" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" font-weight="700" fill="#F8FAFC">MK<tspan fill="#00D4FF">.</tspan></text>
+  <text x="78" y="47" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" letter-spacing="1.7" fill="#00D4FF">SOFTWARE ENGINEER  /  FORWARD DEPLOYED ENGINEER</text>
+
+  <!-- Display Name -->
+  <text x="36" y="102" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="38" font-weight="800" letter-spacing="-0.8" fill="#F8FAFC">Marcus Karam<tspan fill="#00D4FF">.</tspan></text>
+
+  <!-- Engineering Focus -->
+  <text x="36" y="134" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" fill="#94A3B8">Building production B2B CRM/ERP systems, autonomous AI</text>
+  <text x="36" y="155" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" fill="#94A3B8">automation workflows, and offensive security tooling.</text>
+
+  <!-- Portfolio Command Bar -->
+  <rect x="36" y="184" width="500" height="42" rx="2" fill="#0B1118" stroke="#1A2332" />
+  <text x="52" y="209" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" fill="#F8FAFC"><tspan fill="#00D4FF" font-weight="700">&gt; </tspan>https://marcus-karam.vercel.app</text>
+  <text x="520" y="209" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" letter-spacing="1.4" fill="#00D4FF">PORTFOLIO -&gt;</text>
+
+  <!-- Vertical Split -->
+  <line x1="564" y1="24" x2="564" y2="232" stroke="#1A2332" stroke-width="1" />
+
+  <!-- Right Telemetry Dossier -->
+  <circle cx="590" cy="36" r="3.5" fill="#00FFB2" />
+  <text x="601" y="40" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" letter-spacing="1.4" fill="#94A3B8">DOSSIER // LIVE</text>
+  <text x="848" y="40" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" fill="#64748B">@MarcusKaram-source</text>
+
+  
+    <rect x="586" y="60" width="126" height="44" rx="2" fill="#0B1118" stroke="#121A26" stroke-width="1" />
+    <text x="598" y="76" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9" letter-spacing="1.1" fill="#64748B">CONTRIBUTIONS (1Y)</text>
+    <text x="598" y="96" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#F8FAFC">56</text>
+    <rect x="722" y="60" width="126" height="44" rx="2" fill="#0B1118" stroke="#121A26" stroke-width="1" />
+    <text x="734" y="76" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9" letter-spacing="1.1" fill="#64748B">COMMITS (1Y)</text>
+    <text x="734" y="96" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#F8FAFC">44</text>
+    <rect x="586" y="112" width="126" height="44" rx="2" fill="#0B1118" stroke="#121A26" stroke-width="1" />
+    <text x="598" y="128" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9" letter-spacing="1.1" fill="#64748B">ACTIVE STREAK</text>
+    <text x="598" y="148" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#00FFB2">3d</text>
+    <rect x="722" y="112" width="126" height="44" rx="2" fill="#0B1118" stroke="#121A26" stroke-width="1" />
+    <text x="734" y="128" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9" letter-spacing="1.1" fill="#64748B">PUBLIC REPOS</text>
+    <text x="734" y="148" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#F8FAFC">12</text>
+
+  <!-- 26-Week Contribution Sparkline -->
+  <text x="586" y="180" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" letter-spacing="1.2" fill="#64748B">26W VELOCITY</text>
+  <text x="848" y="180" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" letter-spacing="1.1" fill="#64748B">PEAK 15/DAY</text>
+  <line x1="586" y1="226" x2="848" y2="226" stroke="#121A26" stroke-width="1" />
+  <g>
+    <rect x="586.0" y="223" width="6" height="3" rx="1" fill="#141E2B" />
+    <rect x="596.1" y="223" width="6" height="3" rx="1" fill="#141E2B" />
+    <rect x="606.2" y="223" width="6" height="3" rx="1" fill="#141E2B" />
+    <rect x="616.3" y="223" width="6" height="3" rx="1" fill="#141E2B" />
+    <rect x="626.4" y="223" width="6" height="3" rx="1" fill="#141E2B" />
+    <rect x="636.5" y="223" width="6" height="3" rx="1" fill="#141E2B" />
+    <rect x="646.6" y="223" width="6" height="3" rx="1" fill="#141E2B" />
+    <rect x="656.7" y="223" width="6" height="3" rx="1" fill="#141E2B" />
+    <rect x="666.8" y="223" width="6" height="3" rx="1" fill="#141E2B" />
+    <rect x="676.9" y="223" width="6" height="3" rx="1" fill="#141E2B" />
+    <rect x="687.0" y="223" width="6" height="3" rx="1" fill="#141E2B" />
+    <rect x="697.1" y="219" width="6" height="7" rx="1" fill="#00D4FF" />
+    <rect x="707.2" y="223" width="6" height="3" rx="1" fill="#141E2B" />
+    <rect x="717.3" y="223" width="6" height="3" rx="1" fill="#141E2B" />
+    <rect x="727.4" y="223" width="6" height="3" rx="1" fill="#141E2B" />
+    <rect x="737.5" y="223" width="6" height="3" rx="1" fill="#141E2B" />
+    <rect x="747.6" y="223" width="6" height="3" rx="1" fill="#141E2B" />
+    <rect x="757.7" y="223" width="6" height="3" rx="1" fill="#141E2B" />
+    <rect x="767.8" y="223" width="6" height="3" rx="1" fill="#141E2B" />
+    <rect x="777.9" y="223" width="6" height="3" rx="1" fill="#141E2B" />
+    <rect x="788.0" y="212" width="6" height="14" rx="1" fill="#00D4FF" />
+    <rect x="798.1" y="223" width="6" height="3" rx="1" fill="#141E2B" />
+    <rect x="808.2" y="223" width="6" height="3" rx="1" fill="#141E2B" />
+    <rect x="818.3" y="219" width="6" height="7" rx="1" fill="#00D4FF" />
+    <rect x="828.4" y="223" width="6" height="3" rx="1" fill="#141E2B" />
+    <rect x="838.5" y="192" width="6" height="34" rx="1" fill="#00D4FF" />
+  </g>
+</svg>

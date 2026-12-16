@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="188" viewBox="0 0 880 188" role="img" aria-label="Core Stack: TypeScript, Next.js, Node.js, Fastify, Python, FastAPI, PostgreSQL, Redis, Docker">
+  <rect x="0.5" y="0.5" width="879" height="187" rx="3" fill="#060A0F" stroke="#1A2332" />
+  
+  <g stroke="#00D4FF" stroke-width="1.5" fill="none">
+    <path d="M1 10 V1 H10" />
+    <path d="M870 1 H879 V10" />
+    <path d="M1 178 V187 H10" />
+    <path d="M870 187 H879 V178" />
+  </g>
+
+  <text x="24" y="27" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" letter-spacing="1.6" fill="#00D4FF">02 // CORE STACK</text>
+  <text x="856" y="27" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" letter-spacing="1.2" fill="#64748B">PRODUCTION RUNTIME MATRIX</text>
+
+  
+  <rect x="24" y="42" width="264" height="130" rx="2" fill="#0B1118" stroke="#1A2332" />
+  <text x="38" y="62" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" letter-spacing="1.3" fill="#94A3B8">01 / FRONTEND &amp; TYPES</text>
+  <line x1="38" y1="69" x2="274" y2="69" stroke="#121A26" />
+  <rect x="38" y="82" width="3" height="28" fill="#3178C6" />
+  <text x="50" y="94" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#F8FAFC">TypeScript</text>
+  <text x="50" y="109" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" fill="#64748B">Strict domain contracts</text>
+  <rect x="38" y="126" width="3" height="28" fill="#E2E8F0" />
+  <text x="50" y="138" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#F8FAFC">Next.js</text>
+  <text x="50" y="153" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" fill="#64748B">App Router, SSR, EN/AR RTL</text>
+  
+  <rect x="308" y="42" width="264" height="130" rx="2" fill="#0B1118" stroke="#1A2332" />
+  <text x="322" y="62" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" letter-spacing="1.3" fill="#94A3B8">02 / BACKEND &amp; APIS</text>
+  <line x1="322" y1="69" x2="558" y2="69" stroke="#121A26" />
+  
+  <rect x="322" y="82" width="3" height="28" fill="#339933" />
+  <text x="333" y="94" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#F8FAFC">Node.js</text>
+  <text x="333" y="109" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" fill="#64748B">Evented I/O</text>
+  <rect x="448" y="82" width="3" height="28" fill="#E2E8F0" />
+  <text x="459" y="94" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#F8FAFC">Fastify</text>
+  <text x="459" y="109" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" fill="#64748B">Schema REST</text>
+  <rect x="322" y="126" width="3" height="28" fill="#3776AB" />
+  <text x="333" y="138" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#F8FAFC">Python</text>
+  <text x="333" y="153" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" fill="#64748B">AI &amp; workers</text>
+  <rect x="448" y="126" width="3" height="28" fill="#009688" />
+  <text x="459" y="138" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#F8FAFC">FastAPI</text>
+  <text x="459" y="153" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" fill="#64748B">Async APIs</text>
+  
+  <rect x="592" y="42" width="264" height="130" rx="2" fill="#0B1118" stroke="#1A2332" />
+  <text x="606" y="62" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" letter-spacing="1.3" fill="#94A3B8">03 / DATA &amp; INFRA</text>
+  <line x1="606" y1="69" x2="842" y2="69" stroke="#121A26" />
+  
+  <rect x="606" y="80" width="3" height="18" fill="#4169E1" />
+  <text x="617" y="93" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#F8FAFC">PostgreSQL</text>
+  <text x="842" y="93" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" fill="#64748B">Row locks &amp; RLS</text>
+  <rect x="606" y="110" width="3" height="18" fill="#DC382D" />
+  <text x="617" y="123" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#F8FAFC">Redis</text>
+  <text x="842" y="123" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" fill="#64748B">Locks, queues, rate limits</text>
+  <rect x="606" y="140" width="3" height="18" fill="#2496ED" />
+  <text x="617" y="153" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#F8FAFC">Docker</text>
+  <text x="842" y="153" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" fill="#64748B">Isolated runtime builds</text>
+</svg>
