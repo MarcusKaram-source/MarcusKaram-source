@@ -9,7 +9,7 @@
     <img src="./assets/architecture.svg" width="49.2%" alt="Core Architecture: B2B CRM & ERP, AI Agent Automation, Red Teaming" />
   </a>
   <a href="https://github.com/MarcusKaram-source">
-    <img src="./assets/telemetry.svg" width="49.2%" alt="GitHub Telemetry and Activity Pipeline" />
+    <img src="./assets/telemetry.svg?v=2" width="49.2%" alt="GitHub Telemetry and Activity Pipeline" />
   </a>
 </p>
 
@@ -28,7 +28,7 @@
 </p>
 
 <a href="https://marcus-karam.vercel.app">
-  <img src="./assets/stack.svg" width="100%" alt="Tech Stack: TypeScript, Next.js, Fastify, Python, FastAPI, PostgreSQL, Redis, Docker, Linux" />
+  <img src="./assets/stack.svg?v=2" width="100%" alt="Tech Stack: TypeScript, Next.js, Fastify, Python, FastAPI, PostgreSQL, Redis, Docker, Linux" />
 </a>
 
 </div>
