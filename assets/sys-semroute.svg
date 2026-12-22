@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="286" height="284" viewBox="0 0 286 284" role="img" aria-label="semroute repository card">
+  <defs>
+    <pattern id="sr-grid" width="16" height="16" patternUnits="userSpaceOnUse">
+      <path d="M 16 0 L 0 0 0 16" fill="none" stroke="#141A22" stroke-width="0.6" />
+    </pattern>
+    <style>
+      .mono { font-family: 'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
+    </style>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="285" height="283" fill="#090B0E" stroke="#21262D" stroke-width="1" />
+  <g stroke="#8B949E" stroke-width="1.4" fill="none">
+    <path d="M1 10 V1 H10" />
+    <path d="M276 1 H285 V10" />
+    <path d="M1 274 V283 H10" />
+    <path d="M276 283 H285 V274" />
+  </g>
+
+  <text x="18" y="34" class="mono" font-size="13.5" font-weight="700" fill="#F0F6FC">semroute</text>
+  <text x="18" y="58" class="mono" font-size="10.2" fill="#8B949E">OpenAI-compatible LLM proxy with</text>
+  <text x="18" y="74" class="mono" font-size="10.2" fill="#8B949E">L1 exact + L2 ONNX semantic cache</text>
+  <text x="18" y="90" class="mono" font-size="10.2" fill="#8B949E">&amp; zero-LLM complexity router</text>
+
+  <!-- Repo Metadata -->
+  <g transform="translate(18, 110)" fill="#6E7681">
+    <text x="0" y="9" class="mono" font-size="10" fill="#8B949E">ONNX / SSE</text>
+    <line x1="70" y1="0" x2="70" y2="11" stroke="#21262D" />
+    <text x="79" y="9" class="mono" font-size="10" fill="#8B949E">TypeScript</text>
+    <text x="250" y="9" text-anchor="end" class="mono" font-size="9" fill="#00E676">PUBLIC</text>
+  </g>
+
+  <!-- Schematic Box: L1/L2 Cache + Deterministic Router -->
+  <rect x="18" y="138" width="250" height="128" fill="#0D1117" stroke="#21262D" />
+  <rect x="19" y="139" width="248" height="126" fill="url(#sr-grid)" />
+
+  <!-- Flow Connectors -->
+  <g stroke="#484F58" stroke-width="1.2" fill="none">
+    <line x1="66" y1="176" x2="90" y2="176" />
+    <line x1="120" y1="190" x2="120" y2="206" />
+    <line x1="150" y1="220" x2="176" y2="220" />
+    <path d="M150 176 H176" stroke="#00E676" stroke-dasharray="3,2" />
+    <path d="M214 206 V190" />
+    <path d="M214 220 H252" stroke="#58A6FF" />
+  </g>
+
+  <!-- Inbound Request -->
+  <rect x="28" y="162" width="38" height="28" rx="2" fill="#090B0E" stroke="#8B949E" />
+  <text x="47" y="179" text-anchor="middle" class="mono" font-size="8.5" fill="#E6EDF3">REQ</text>
+
+  <!-- L1 Exact Cache -->
+  <rect x="90" y="162" width="60" height="28" rx="2" fill="#090B0E" stroke="#00E676" stroke-width="1.2" />
+  <text x="120" y="175" text-anchor="middle" class="mono" font-size="8.5" font-weight="700" fill="#00E676">L1 SHA</text>
+  <text x="120" y="185" text-anchor="middle" class="mono" font-size="7.5" fill="#6E7681">EXACT</text>
+
+  <!-- L2 ONNX Semantic Cache -->
+  <rect x="90" y="206" width="60" height="28" rx="2" fill="#090B0E" stroke="#58A6FF" stroke-width="1.2" />
+  <text x="120" y="219" text-anchor="middle" class="mono" font-size="8.5" font-weight="700" fill="#58A6FF">L2 ONNX</text>
+  <text x="120" y="229" text-anchor="middle" class="mono" font-size="7.5" fill="#6E7681">COSINE</text>
+
+  <!-- Cache Hit Output -->
+  <rect x="176" y="162" width="76" height="28" rx="2" fill="#0E4429" stroke="#00E676" stroke-width="1" />
+  <text x="214" y="179" text-anchor="middle" class="mono" font-size="8.5" font-weight="700" fill="#00E676">CACHE HIT</text>
+
+  <!-- Complexity Router -->
+  <rect x="176" y="206" width="76" height="28" rx="2" fill="#090B0E" stroke="#8B949E" stroke-width="1.2" />
+  <text x="214" y="219" text-anchor="middle" class="mono" font-size="8.5" fill="#E6EDF3">ROUTER</text>
+  <text x="214" y="229" text-anchor="middle" class="mono" font-size="7.5" fill="#6E7681">0-LLM MATH</text>
+
+  <!-- Footer Status -->
+  <text x="28" y="254" class="mono" font-size="8" fill="#6E7681">POST /v1/chat/completions  //  SSE</text>
+</svg>

@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="286" height="284" viewBox="0 0 286 284" role="img" aria-label="dagrun repository card">
+  <defs>
+    <pattern id="dg-grid" width="16" height="16" patternUnits="userSpaceOnUse">
+      <path d="M 16 0 L 0 0 0 16" fill="none" stroke="#141A22" stroke-width="0.6" />
+    </pattern>
+    <style>
+      .mono { font-family: 'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
+    </style>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="285" height="283" fill="#090B0E" stroke="#21262D" stroke-width="1" />
+  <g stroke="#8B949E" stroke-width="1.4" fill="none">
+    <path d="M1 10 V1 H10" />
+    <path d="M276 1 H285 V10" />
+    <path d="M1 274 V283 H10" />
+    <path d="M276 283 H285 V274" />
+  </g>
+
+  <text x="18" y="34" class="mono" font-size="13.5" font-weight="700" fill="#F0F6FC">dagrun</text>
+  <text x="18" y="58" class="mono" font-size="10.2" fill="#8B949E">Durable, zero-broker SQLite WAL</text>
+  <text x="18" y="74" class="mono" font-size="10.2" fill="#8B949E">DAG execution engine for Python</text>
+  <text x="18" y="90" class="mono" font-size="10.2" fill="#8B949E">async workflows &amp; AI agents</text>
+
+  <!-- Repo Metadata -->
+  <g transform="translate(18, 110)" fill="#6E7681">
+    <text x="0" y="9" class="mono" font-size="10" fill="#8B949E">SQLITE WAL</text>
+    <line x1="70" y1="0" x2="70" y2="11" stroke="#21262D" />
+    <text x="79" y="9" class="mono" font-size="10" fill="#8B949E">Python</text>
+    <text x="250" y="9" text-anchor="end" class="mono" font-size="9" fill="#00E676">PUBLIC</text>
+  </g>
+
+  <!-- Schematic Box: Durable DAG + WAL Checkpoint Log -->
+  <rect x="18" y="138" width="250" height="128" fill="#0D1117" stroke="#21262D" />
+  <rect x="19" y="139" width="248" height="126" fill="url(#dg-grid)" />
+
+  <!-- DAG Edges -->
+  <g stroke="#484F58" stroke-width="1.2" fill="none">
+    <path d="M62 178 H84 L98 160 H112" />
+    <path d="M62 178 H84 L98 196 H112" />
+    <path d="M148 160 H164 L178 178 H194" />
+    <path d="M148 196 H164 L178 178 H194" />
+    <line x1="226" y1="178" x2="246" y2="178" stroke="#00E676" />
+  </g>
+  <!-- Checkpoint vertical drops to WAL bar -->
+  <g stroke="#30363D" stroke-width="1" stroke-dasharray="2,2">
+    <line x1="46" y1="188" x2="46" y2="232" />
+    <line x1="130" y1="206" x2="130" y2="232" />
+    <line x1="210" y1="188" x2="210" y2="232" />
+  </g>
+
+  <!-- DAG Nodes -->
+  <rect x="30" y="168" width="32" height="20" rx="2" fill="#090B0E" stroke="#00E676" stroke-width="1.2" />
+  <text x="46" y="181" text-anchor="middle" class="mono" font-size="8.5" fill="#00E676">N0</text>
+
+  <rect x="112" y="150" width="36" height="20" rx="2" fill="#090B0E" stroke="#00E676" stroke-width="1.2" />
+  <text x="130" y="163" text-anchor="middle" class="mono" font-size="8.5" fill="#E6EDF3">N1</text>
+
+  <rect x="112" y="186" width="36" height="20" rx="2" fill="#090B0E" stroke="#58A6FF" stroke-width="1.2" />
+  <text x="130" y="199" text-anchor="middle" class="mono" font-size="8.5" fill="#E6EDF3">N2</text>
+
+  <rect x="194" y="168" width="32" height="20" rx="2" fill="#090B0E" stroke="#8B949E" stroke-width="1.2" />
+  <text x="210" y="181" text-anchor="middle" class="mono" font-size="8.5" fill="#E6EDF3">N3</text>
+
+  <circle cx="248" cy="178" r="4" fill="#00E676" />
+
+  <!-- WAL Checkpoint Strip -->
+  <rect x="30" y="232" width="224" height="22" rx="2" fill="#090B0E" stroke="#21262D" />
+  <text x="40" y="246" class="mono" font-size="8.5" fill="#6E7681">WAL</text>
+  <rect x="70" y="238" width="34" height="10" rx="1" fill="#0E4429" stroke="#00E676" stroke-width="0.8" />
+  <rect x="110" y="238" width="34" height="10" rx="1" fill="#0E4429" stroke="#00E676" stroke-width="0.8" />
+  <rect x="150" y="238" width="34" height="10" rx="1" fill="#1C2D3D" stroke="#58A6FF" stroke-width="0.8" />
+  <rect x="190" y="238" width="56" height="10" rx="1" fill="#141A21" stroke="#30363D" stroke-width="0.8" />
+</svg>
